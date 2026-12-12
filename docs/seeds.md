@@ -11,7 +11,7 @@ addresses or mail, and no hunters' handles.
 
 **By default a new install loads the public starter seed by itself**: on its
 first start, with an empty database, it downloads
-`https://github.com/yubrew/huntdeck/releases/download/seed/seed.db.gz`
+`https://github.com/mdpsec/huntdeck/releases/download/seed/seed.db.gz`
 (refreshed daily, about 35 MB), checks it against the SHA-256 published
 beside it and loads it, then polls for itself as usual. It does that once:
 from then on the install keeps its own data and never asks again. If the

@@ -238,8 +238,9 @@ const (
 	DefaultLogFormat = "text"
 	DefaultTimezone  = "America/New_York"
 	// DefaultSeedURL is the public starter seed, refreshed daily: public
-	// programs' platform data and history only (a signed-out seed).
-	DefaultSeedURL = "https://github.com/yubrew/huntdeck/releases/download/seed/seed.db.gz"
+	// programs' platform data and history only (a signed-out seed). It is
+	// the original repository's: this fork publishes none of its own.
+	DefaultSeedURL = "https://github.com/mdpsec/huntdeck/releases/download/seed/seed.db.gz"
 )
 
 // Source abstracts environment and file access so Load is testable.
