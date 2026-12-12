@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 // With no polls (a demo, an install loaded from a seed), the last update

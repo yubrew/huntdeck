@@ -6,7 +6,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // Small line charts for the Programs list's trend cells (programtrends.go):

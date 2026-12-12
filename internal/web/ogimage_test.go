@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 func TestOGCard(t *testing.T) {

@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 // InviteAccepted records that the user accepted the invitation to

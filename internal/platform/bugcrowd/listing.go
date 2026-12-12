@@ -10,7 +10,7 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 type engagementJSON struct {

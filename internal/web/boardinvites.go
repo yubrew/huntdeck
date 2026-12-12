@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // The hunt board's Invites box: every invitation waiting to be accepted,

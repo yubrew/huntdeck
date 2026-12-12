@@ -4,8 +4,8 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/mdpsec/huntdeck/internal/huntmail"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/huntmail"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // Mail a platform relays names its program by the sender's name: the

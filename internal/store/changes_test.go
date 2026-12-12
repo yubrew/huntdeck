@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 // A flip-flopping program's state changes (FlipFlops or more in a week)

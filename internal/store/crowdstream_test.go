@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 // A feed that has never listed a report is kept private, not empty: it

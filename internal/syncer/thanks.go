@@ -5,7 +5,7 @@ import (
 	"maps"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 // thanksFull is how often a program's whole Thanks list is read again: the

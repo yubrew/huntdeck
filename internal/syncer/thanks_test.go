@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 // stubThanks answers FetchThanks from list: everything when known is nil,

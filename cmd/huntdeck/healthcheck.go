@@ -8,7 +8,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/config"
+	"github.com/yubrew/huntdeck/internal/config"
 )
 
 // healthcheck lets Docker probe the server without curl in the image.

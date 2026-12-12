@@ -13,9 +13,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/httpclient"
-	"github.com/mdpsec/huntdeck/internal/platform/immunefi"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/httpclient"
+	"github.com/yubrew/huntdeck/internal/platform/immunefi"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // Immunefi's document polls like a platform, full or quick: scope, the

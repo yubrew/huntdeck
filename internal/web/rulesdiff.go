@@ -5,8 +5,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // rewardChange is one difference between two bounty tables: a row added

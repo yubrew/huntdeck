@@ -18,9 +18,9 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/mdpsec/huntdeck/internal/config"
-	"github.com/mdpsec/huntdeck/internal/secretbox"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/config"
+	"github.com/yubrew/huntdeck/internal/secretbox"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // prefix starts every saved value's settings key.

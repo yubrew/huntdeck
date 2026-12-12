@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mdpsec/huntdeck/internal/db"
+	"github.com/yubrew/huntdeck/internal/db"
 )
 
 // Only a signed-out seed's database, holding nothing private or of an

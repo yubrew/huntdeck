@@ -5,8 +5,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/humanize"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/humanize"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 func TestBuildMonthChart(t *testing.T) {

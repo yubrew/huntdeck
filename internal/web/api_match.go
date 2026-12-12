@@ -7,8 +7,8 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/mdpsec/huntdeck/internal/scope"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/scope"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // Bulk matching limits: about a large subdomain list, and its bytes.

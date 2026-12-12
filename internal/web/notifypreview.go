@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/notify"
+	"github.com/yubrew/huntdeck/internal/notify"
 )
 
 // The Notifications page shows what messages look like, and the channel

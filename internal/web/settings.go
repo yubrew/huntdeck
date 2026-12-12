@@ -10,10 +10,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/huntscore"
-	"github.com/mdpsec/huntdeck/internal/reports"
-	"github.com/mdpsec/huntdeck/internal/scheduler"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/huntscore"
+	"github.com/yubrew/huntdeck/internal/reports"
+	"github.com/yubrew/huntdeck/internal/scheduler"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 type settingsData struct {

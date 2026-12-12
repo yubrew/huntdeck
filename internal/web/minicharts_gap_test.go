@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 func dayValues(vals ...float64) []store.DayValue {

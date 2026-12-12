@@ -5,7 +5,7 @@ import (
 	"maps"
 	"slices"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // The Stats page's bounties per month: shown on Hacktivity and CrowdStream

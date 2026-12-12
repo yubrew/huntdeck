@@ -9,9 +9,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mdpsec/huntdeck/internal/config"
-	"github.com/mdpsec/huntdeck/internal/overrides"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/config"
+	"github.com/yubrew/huntdeck/internal/overrides"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // fakeRestarter records restarts; while pending it waits for waiting.

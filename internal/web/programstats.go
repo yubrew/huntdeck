@@ -1,8 +1,8 @@
 package web
 
 import (
-	"github.com/mdpsec/huntdeck/internal/humanize"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/humanize"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // historyChart is one of the platform's own numbers over every day

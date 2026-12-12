@@ -8,12 +8,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/db"
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/platform/fake"
-	"github.com/mdpsec/huntdeck/internal/scheduler"
-	"github.com/mdpsec/huntdeck/internal/store"
-	"github.com/mdpsec/huntdeck/internal/syncer"
+	"github.com/yubrew/huntdeck/internal/db"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform/fake"
+	"github.com/yubrew/huntdeck/internal/scheduler"
+	"github.com/yubrew/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/syncer"
 )
 
 // Invitations are accepted as they come only where the platform is set to:

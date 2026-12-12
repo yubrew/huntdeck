@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/scope"
+	"github.com/yubrew/huntdeck/internal/scope"
 )
 
 // The Targets, Changes and Disclosed pages' filter rails show how many rows

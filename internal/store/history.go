@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 // ScopeHistoryDue returns up to limit live programs of the platform whose

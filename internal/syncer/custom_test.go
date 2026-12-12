@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform/custom"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/platform/custom"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // A custom source polls like a platform: its scope is stored and its

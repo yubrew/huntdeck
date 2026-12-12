@@ -9,9 +9,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/db"
-	"github.com/mdpsec/huntdeck/internal/store"
-	"github.com/mdpsec/huntdeck/internal/web"
+	"github.com/yubrew/huntdeck/internal/db"
+	"github.com/yubrew/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/web"
 )
 
 // A demo seed is a signed-out seed (store.SeedOptions.SignedOut) written

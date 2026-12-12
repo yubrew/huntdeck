@@ -10,9 +10,9 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/mdpsec/huntdeck/internal/huntmail"
-	"github.com/mdpsec/huntdeck/internal/store"
-	"github.com/mdpsec/huntdeck/internal/testcreds"
+	"github.com/yubrew/huntdeck/internal/huntmail"
+	"github.com/yubrew/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/testcreds"
 )
 
 // A program's Credentials tab: the test credentials it hands out, as

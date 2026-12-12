@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"log/slog"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // Disclosed reports' timelines (when each was resolved and paid) are read

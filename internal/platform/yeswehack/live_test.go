@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/httpclient"
+	"github.com/yubrew/huntdeck/internal/httpclient"
 )
 
 // TestLive checks the real API still looks the way this package expects.

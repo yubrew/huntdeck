@@ -4,7 +4,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // Bounties per month chart in the currency most is paid in; the cell adds

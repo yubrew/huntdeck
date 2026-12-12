@@ -17,13 +17,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/db"
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/platform/fake"
-	"github.com/mdpsec/huntdeck/internal/platform/independent"
-	"github.com/mdpsec/huntdeck/internal/scope"
-	"github.com/mdpsec/huntdeck/internal/store"
-	"github.com/mdpsec/huntdeck/internal/syncer"
+	"github.com/yubrew/huntdeck/internal/db"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform/fake"
+	"github.com/yubrew/huntdeck/internal/platform/independent"
+	"github.com/yubrew/huntdeck/internal/scope"
+	"github.com/yubrew/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/syncer"
 )
 
 // sink is a stand-in chat service or webhook that records what it gets

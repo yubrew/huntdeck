@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // severityChoices are the Disclosed page's severity filter values.

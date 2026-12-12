@@ -7,8 +7,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // How a duplicate's original was rated against what the duplicate was

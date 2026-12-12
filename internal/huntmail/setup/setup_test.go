@@ -17,7 +17,7 @@ import (
 	"testing/fstest"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/httpclient"
+	"github.com/yubrew/huntdeck/internal/httpclient"
 )
 
 const testToken = "cf-test-token-0123456789"

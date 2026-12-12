@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mdpsec/huntdeck/internal/config"
-	"github.com/mdpsec/huntdeck/internal/overrides"
+	"github.com/yubrew/huntdeck/internal/config"
+	"github.com/yubrew/huntdeck/internal/overrides"
 )
 
 // A read-only copy serves the platform data but nothing that changes

@@ -11,9 +11,9 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/huntscore"
-	"github.com/mdpsec/huntdeck/internal/scope"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/huntscore"
+	"github.com/yubrew/huntdeck/internal/scope"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // programData is a program's page. The head and the headline numbers

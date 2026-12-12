@@ -4,7 +4,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // acceptedJSON summarises a program's accepted, undisclosed reports.

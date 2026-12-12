@@ -4,7 +4,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/humanize"
+	"github.com/yubrew/huntdeck/internal/humanize"
 )
 
 // The Stats pages' cells: each number with its line, or when the line

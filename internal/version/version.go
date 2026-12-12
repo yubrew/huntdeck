@@ -4,7 +4,7 @@ package version
 import "runtime/debug"
 
 // Version is set at build time with
-// -ldflags "-X github.com/mdpsec/huntdeck/internal/version.Version=v1.2.3".
+// -ldflags "-X github.com/yubrew/huntdeck/internal/version.Version=v1.2.3".
 var Version = "dev"
 
 // String returns the version plus the VCS revision when the binary was built

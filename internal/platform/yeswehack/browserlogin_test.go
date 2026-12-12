@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/httpclient"
-	"github.com/mdpsec/huntdeck/internal/weblogin"
+	"github.com/yubrew/huntdeck/internal/httpclient"
+	"github.com/yubrew/huntdeck/internal/weblogin"
 )
 
 // numberedJWT is an unsigned token expiring at exp, told apart by n.

@@ -9,10 +9,10 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/mdpsec/huntdeck/internal/config"
-	"github.com/mdpsec/huntdeck/internal/db"
-	"github.com/mdpsec/huntdeck/internal/secretbox"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/config"
+	"github.com/yubrew/huntdeck/internal/db"
+	"github.com/yubrew/huntdeck/internal/secretbox"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 const password = "p#ss$word!-unique-7f3a"

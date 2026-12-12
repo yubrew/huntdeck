@@ -7,8 +7,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // historyPerPoll bounds how many programs' scope history one full poll

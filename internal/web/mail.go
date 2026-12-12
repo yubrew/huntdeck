@@ -11,8 +11,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/huntmail"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/huntmail"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // The Email page: the user's HuntMail inbox (huntmail.go), read on the

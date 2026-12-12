@@ -10,8 +10,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // DefaultQuietDays is how many days an undecided report can go without a

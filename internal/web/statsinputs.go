@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // What the Stats pages are built from takes a second or more to read, so

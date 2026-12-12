@@ -21,7 +21,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/httpclient"
+	"github.com/yubrew/huntdeck/internal/httpclient"
 )
 
 // DefaultBase is where the European Central Bank publishes the rates.

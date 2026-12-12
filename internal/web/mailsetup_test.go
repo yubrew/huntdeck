@@ -12,10 +12,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/config"
-	"github.com/mdpsec/huntdeck/internal/httpclient"
-	"github.com/mdpsec/huntdeck/internal/huntmail/setup"
-	"github.com/mdpsec/huntdeck/internal/overrides"
+	"github.com/yubrew/huntdeck/internal/config"
+	"github.com/yubrew/huntdeck/internal/httpclient"
+	"github.com/yubrew/huntdeck/internal/huntmail/setup"
+	"github.com/yubrew/huntdeck/internal/overrides"
 )
 
 const setupToken = "cf-token-for-the-test-0123"

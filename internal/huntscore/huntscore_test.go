@@ -6,9 +6,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/scope"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/scope"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 var now = time.Date(2026, 10, 26, 12, 0, 0, 0, time.UTC)

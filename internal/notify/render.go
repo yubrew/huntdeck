@@ -9,10 +9,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/humanize"
-	"github.com/mdpsec/huntdeck/internal/reports"
-	"github.com/mdpsec/huntdeck/internal/scope"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/humanize"
+	"github.com/yubrew/huntdeck/internal/reports"
+	"github.com/yubrew/huntdeck/internal/scope"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // Message size limits, below each service's own (Discord 2,000 characters,

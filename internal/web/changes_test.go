@@ -7,9 +7,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/scope"
-	"github.com/mdpsec/huntdeck/internal/syncer"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/scope"
+	"github.com/yubrew/huntdeck/internal/syncer"
 )
 
 // The Changes page narrows scope changes to added, removed or edited

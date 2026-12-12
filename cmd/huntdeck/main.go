@@ -9,7 +9,7 @@ import (
 	"os"
 	_ "time/tzdata" // time zone names work in a container without zoneinfo files
 
-	"github.com/mdpsec/huntdeck/internal/version"
+	"github.com/yubrew/huntdeck/internal/version"
 )
 
 const usage = `HuntDeck — self-hosted bug bounty scope tracker

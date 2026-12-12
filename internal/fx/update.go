@@ -7,7 +7,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // Store is what Updater needs of the database.

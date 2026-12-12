@@ -26,9 +26,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/httpclient"
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/scope"
+	"github.com/yubrew/huntdeck/internal/httpclient"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/scope"
 )
 
 // Name is the platform's stored name.

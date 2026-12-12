@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/humanize"
+	"github.com/yubrew/huntdeck/internal/humanize"
 )
 
 // Money and durations come from internal/humanize, one format for every

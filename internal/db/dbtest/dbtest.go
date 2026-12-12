@@ -15,7 +15,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/mdpsec/huntdeck/internal/db"
+	"github.com/yubrew/huntdeck/internal/db"
 )
 
 // template is the migrated database's path, built on first use. Test

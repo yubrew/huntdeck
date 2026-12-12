@@ -9,10 +9,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/huntmail"
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/store"
-	"github.com/mdpsec/huntdeck/internal/testcreds"
+	"github.com/yubrew/huntdeck/internal/huntmail"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/testcreds"
 )
 
 // stubKeeper answers for program acme with one held set; claims answer err.

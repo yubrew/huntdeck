@@ -3,8 +3,8 @@ package main
 import (
 	"testing"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/platform/fake"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform/fake"
 )
 
 // The scheduler and syncer find optional features by type assertion, so the

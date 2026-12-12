@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mdpsec/huntdeck/internal/weblogin"
+	"github.com/yubrew/huntdeck/internal/weblogin"
 )
 
 // fakeBrowser is the shared login browser, with a tab for "fake": Show

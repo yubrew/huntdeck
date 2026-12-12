@@ -4,9 +4,9 @@ import (
 	"net/url"
 	"strconv"
 
-	"github.com/mdpsec/huntdeck/internal/humanize"
-	"github.com/mdpsec/huntdeck/internal/reports"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/humanize"
+	"github.com/yubrew/huntdeck/internal/reports"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // Notifications about the user's own reports: syncs keep what they find

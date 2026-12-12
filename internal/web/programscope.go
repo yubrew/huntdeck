@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // scopeView is a program page's Scope tab: one of in scope, out of scope

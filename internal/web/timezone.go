@@ -8,8 +8,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/config"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/config"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // location is the time zone pages show times in: the one chosen in

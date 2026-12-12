@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/db/dbtest"
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/scope"
+	"github.com/yubrew/huntdeck/internal/db/dbtest"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/scope"
 )
 
 func newTestStore(t *testing.T, now func() time.Time) *Store {

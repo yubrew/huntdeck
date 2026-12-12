@@ -37,10 +37,10 @@ import (
 
 	"golang.org/x/time/rate"
 
-	"github.com/mdpsec/huntdeck/internal/httpclient"
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/scope"
-	"github.com/mdpsec/huntdeck/internal/weblogin"
+	"github.com/yubrew/huntdeck/internal/httpclient"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/scope"
+	"github.com/yubrew/huntdeck/internal/weblogin"
 )
 
 // Name is the platform identifier stored in the database.

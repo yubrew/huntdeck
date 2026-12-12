@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/reports"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/reports"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // The user's own reports in the API: /api/v1/reports (the Reports page's

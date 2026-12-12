@@ -10,10 +10,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/config"
-	"github.com/mdpsec/huntdeck/internal/huntmail/setup"
-	"github.com/mdpsec/huntdeck/internal/overrides"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/config"
+	"github.com/yubrew/huntdeck/internal/huntmail/setup"
+	"github.com/yubrew/huntdeck/internal/overrides"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // Settings' Accounts tab: the platforms' credentials and the other

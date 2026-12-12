@@ -17,8 +17,8 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/scope"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/scope"
 )
 
 // Name is the platform name programs added by hand are stored under.

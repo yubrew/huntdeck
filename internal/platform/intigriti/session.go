@@ -14,8 +14,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/weblogin"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/weblogin"
 )
 
 // The researcher web app (app.intigriti.com) shows more than the API: stats

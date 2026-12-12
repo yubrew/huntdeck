@@ -13,10 +13,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/db/dbtest"
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/platform/fake"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/db/dbtest"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform/fake"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 func TestMain(m *testing.M) { os.Exit(dbtest.Main(m)) }

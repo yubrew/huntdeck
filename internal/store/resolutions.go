@@ -7,7 +7,7 @@ import (
 	"slices"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 // resolutionCursorKey names the setting holding the latest activity time

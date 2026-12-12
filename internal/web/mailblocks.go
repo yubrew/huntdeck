@@ -8,9 +8,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/huntmail"
-	"github.com/mdpsec/huntdeck/internal/scope"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/huntmail"
+	"github.com/yubrew/huntdeck/internal/scope"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // HuntMail's blocks (huntmail/blocks.go), which it keeps and applies: mail

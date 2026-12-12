@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 func reportAt(day int) time.Time { return time.Date(2026, 3, day, 10, 0, 0, 0, time.UTC) }

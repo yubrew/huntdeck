@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/weblogin"
+	"github.com/yubrew/huntdeck/internal/weblogin"
 )
 
 func TestLoginThenListWithSessionChecks(t *testing.T) {

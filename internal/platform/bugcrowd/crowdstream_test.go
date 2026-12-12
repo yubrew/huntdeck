@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 func TestFetchAcceptedForOneProgram(t *testing.T) {

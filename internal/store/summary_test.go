@@ -4,8 +4,8 @@ import (
 	"context"
 	"testing"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/scope"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/scope"
 )
 
 // The hunt board's totals are the pages they link to: open programs,

@@ -3,7 +3,7 @@ package web
 import (
 	"strings"
 
-	"github.com/mdpsec/huntdeck/internal/scope"
+	"github.com/yubrew/huntdeck/internal/scope"
 )
 
 // Targets also lists assets that aren't addresses (apps, executables,

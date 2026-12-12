@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 // Report timelines (platform.TimelineFetcher): once a report is disclosed,

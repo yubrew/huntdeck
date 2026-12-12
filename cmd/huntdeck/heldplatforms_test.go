@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/db"
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/db"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // A read-only copy's platforms are its seed's, in the usual order, with

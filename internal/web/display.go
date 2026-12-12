@@ -8,8 +8,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/scope"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/scope"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // palette is a colour theme offered in Settings and the Theme menu; static/css/00-theme.css defines it and

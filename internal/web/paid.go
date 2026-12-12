@@ -9,8 +9,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/humanize"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/humanize"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // The Paid page: every report a platform shows a bounty for, one by one,

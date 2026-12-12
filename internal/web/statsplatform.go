@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // A platform's stats page (/stats/{platform}): the Stats page's tiles for

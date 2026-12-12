@@ -6,9 +6,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/platform/fake"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform/fake"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // Polls keep the pending invitations: listed ones are pending with their

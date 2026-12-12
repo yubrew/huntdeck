@@ -6,7 +6,7 @@ import (
 	"html/template"
 	"strings"
 
-	"github.com/mdpsec/huntdeck/internal/platform/intigriti"
+	"github.com/yubrew/huntdeck/internal/platform/intigriti"
 	"github.com/yuin/goldmark"
 	"github.com/yuin/goldmark/ast"
 	"github.com/yuin/goldmark/extension"

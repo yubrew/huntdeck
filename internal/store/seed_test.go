@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mdpsec/huntdeck/internal/db"
+	"github.com/yubrew/huntdeck/internal/db"
 )
 
 // Every table and column is either copied into seeds or left out on

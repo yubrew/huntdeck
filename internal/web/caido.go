@@ -3,8 +3,8 @@ package web
 import (
 	"strings"
 
-	"github.com/mdpsec/huntdeck/internal/scope"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/scope"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // A program's scope for Caido (scope/caido.go): the file the program page's

@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 // Assets that aren't addresses (apps, executables, hardware, source code,

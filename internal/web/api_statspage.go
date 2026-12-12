@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // The Stats pages' numbers as JSON: /api/v1/stats/platforms is the Stats

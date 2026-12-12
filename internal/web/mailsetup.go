@@ -9,7 +9,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/huntmail/setup"
+	"github.com/yubrew/huntdeck/internal/huntmail/setup"
 )
 
 // Email › HuntMail › Setup: HuntMail's address and key (its Accounts

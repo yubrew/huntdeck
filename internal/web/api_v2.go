@@ -3,7 +3,7 @@ package web
 import (
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // API v2: programs as v1 has them, but each number that can be estimated

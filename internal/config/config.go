@@ -81,7 +81,7 @@ type Config struct {
 	// name it. None if empty.
 	XAccount string
 	// RepoURL is HuntDeck's source repository (HUNTDECK_REPO_URL), such as
-	// https://github.com/mdpsec/huntdeck: a read-only copy links to it so
+	// https://github.com/yubrew/huntdeck: a read-only copy links to it so
 	// visitors can run their own. None if empty.
 	RepoURL string
 	// HUNTDECK_TURNSTILE_SITEKEY: the site key of a Cloudflare Turnstile
@@ -239,7 +239,7 @@ const (
 	DefaultTimezone  = "America/New_York"
 	// DefaultSeedURL is the public starter seed, refreshed daily: public
 	// programs' platform data and history only (a signed-out seed).
-	DefaultSeedURL = "https://github.com/mdpsec/huntdeck/releases/download/seed/seed.db.gz"
+	DefaultSeedURL = "https://github.com/yubrew/huntdeck/releases/download/seed/seed.db.gz"
 )
 
 // Source abstracts environment and file access so Load is testable.
@@ -285,7 +285,7 @@ func Load(src Source) (Config, error) {
 
 	if cfg.RepoURL = strings.TrimSuffix(r.get("HUNTDECK_REPO_URL", ""), "/"); cfg.RepoURL != "" {
 		if u, err := url.Parse(cfg.RepoURL); err != nil || u.Scheme != "https" || u.Host == "" || u.RawQuery != "" || u.Fragment != "" || u.User != nil {
-			r.errs = append(r.errs, fmt.Errorf("HUNTDECK_REPO_URL %q: not an https address like https://github.com/mdpsec/huntdeck", cfg.RepoURL))
+			r.errs = append(r.errs, fmt.Errorf("HUNTDECK_REPO_URL %q: not an https address like https://github.com/yubrew/huntdeck", cfg.RepoURL))
 		}
 	}
 

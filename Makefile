@@ -1,5 +1,5 @@
 VERSION ?= dev
-LDFLAGS := -s -w -X github.com/mdpsec/huntdeck/internal/version.Version=$(VERSION)
+LDFLAGS := -s -w -X github.com/yubrew/huntdeck/internal/version.Version=$(VERSION)
 GOLANGCI_LINT ?= golangci-lint
 # e.g. DOCKER_BUILD_FLAGS=--network=host on hosts without a docker0 bridge
 DOCKER_BUILD_FLAGS ?=
@@ -34,7 +34,7 @@ docker:
 #   docker run --privileged --rm tonistiigi/binfmt --install arm64
 # e.g. BUILDER_FLAGS="--driver-opt network=host" on hosts without a docker0 bridge
 BUILDER_FLAGS ?=
-IMAGE ?= ghcr.io/mdpsec/huntdeck
+IMAGE ?= ghcr.io/yubrew/huntdeck
 PLATFORMS ?= linux/amd64
 release-image:
 	@case "$(VERSION)" in v[0-9]*) ;; *) echo "VERSION=vX.Y.Z, the tag being released" >&2; exit 1;; esac
@@ -42,7 +42,7 @@ release-image:
 	docker buildx inspect huntdeck-release >/dev/null 2>&1 || docker buildx create --name huntdeck-release --driver docker-container $(BUILDER_FLAGS)
 	docker buildx build --builder huntdeck-release $(DOCKER_BUILD_FLAGS) --platform $(PLATFORMS) \
 		--build-arg VERSION=$(VERSION) --sbom=true --provenance=mode=max \
-		--label org.opencontainers.image.source=https://github.com/mdpsec/huntdeck \
+		--label org.opencontainers.image.source=https://github.com/yubrew/huntdeck \
 		--label org.opencontainers.image.version=$(VERSION) \
 		--label org.opencontainers.image.licenses=FSL-1.1-ALv2 \
 		-t $(IMAGE):$(VERSION) -t $(IMAGE):latest --push .

@@ -73,10 +73,10 @@ them.</sub>
 You need Docker with Compose.
 
 ```sh
-git clone https://github.com/mdpsec/huntdeck.git
+git clone https://github.com/yubrew/huntdeck.git
 cd huntdeck
 cp .env.example .env    # optional: credentials can go in Settings > Accounts instead
-docker compose pull     # the published image, ghcr.io/mdpsec/huntdeck
+docker compose pull     # the published image, ghcr.io/yubrew/huntdeck
 docker compose up -d    # or `docker compose up -d --build` to build it yourself
 ```
 
@@ -110,7 +110,7 @@ Using Claude Code, Codex, Cursor or another coding agent with a shell? Paste
 this in and it will set HuntDeck up and check it works:
 
 ````text
-Install HuntDeck (https://github.com/mdpsec/huntdeck), a self-hosted bug bounty
+Install HuntDeck (https://github.com/yubrew/huntdeck), a self-hosted bug bounty
 scope tracker, on this machine with Docker Compose, then check it works.
 
 1. Check that `docker` and `docker compose` work. If they don't, stop and tell
@@ -251,7 +251,7 @@ release brought.
 
 ## Feedback
 
-Found a bug or want a feature? [Open an issue](https://github.com/mdpsec/huntdeck/issues).
+Found a bug or want a feature? [Open an issue](https://github.com/yubrew/huntdeck/issues).
 For anything else, or to hear about new releases, follow
 [@mdp_sec on X](https://x.com/mdp_sec) and send a message there.
 

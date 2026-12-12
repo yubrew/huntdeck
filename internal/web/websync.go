@@ -6,9 +6,9 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/scheduler"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/scheduler"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // webSyncRow is one platform's browser sync on the settings page.

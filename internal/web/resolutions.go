@@ -4,8 +4,8 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/humanize"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/humanize"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // The resolved-reports panel charts a program's resolutions, its shown

@@ -10,11 +10,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/humanize"
-	"github.com/mdpsec/huntdeck/internal/huntscore"
-	"github.com/mdpsec/huntdeck/internal/scheduler"
-	"github.com/mdpsec/huntdeck/internal/scope"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/humanize"
+	"github.com/yubrew/huntdeck/internal/huntscore"
+	"github.com/yubrew/huntdeck/internal/scheduler"
+	"github.com/yubrew/huntdeck/internal/scope"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // Pages are templates/*.html, each parsed with layout.html and the shared

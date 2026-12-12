@@ -35,7 +35,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/httpclient"
+	"github.com/yubrew/huntdeck/internal/httpclient"
 )
 
 // DefaultAPI is Cloudflare's API.

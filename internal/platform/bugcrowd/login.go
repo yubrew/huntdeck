@@ -13,8 +13,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/httpclient"
-	"github.com/mdpsec/huntdeck/internal/totp"
+	"github.com/yubrew/huntdeck/internal/httpclient"
+	"github.com/yubrew/huntdeck/internal/totp"
 )
 
 // Bugcrowd researchers sign in through Okta's Identity Engine ("IDX"):

@@ -12,7 +12,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/browser"
+	"github.com/yubrew/huntdeck/internal/browser"
 )
 
 // Done is the step of a signed-in page.

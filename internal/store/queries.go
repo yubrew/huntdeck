@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/scope"
+	"github.com/yubrew/huntdeck/internal/scope"
 )
 
 // TargetFilter selects targets for export.

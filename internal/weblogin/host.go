@@ -10,7 +10,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/browser"
+	"github.com/yubrew/huntdeck/internal/browser"
 )
 
 // Host is the one Chrome every website login shares, as a person has one

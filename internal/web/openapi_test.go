@@ -13,8 +13,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/reports"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/reports"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // TestOpenAPIDocumentsEveryRoute: every API route has an operation in

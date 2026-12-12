@@ -9,7 +9,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/weblogin"
+	"github.com/yubrew/huntdeck/internal/weblogin"
 )
 
 // who starts the website login's errors.

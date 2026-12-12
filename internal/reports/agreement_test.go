@@ -3,7 +3,7 @@ package reports
 import (
 	"testing"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 func TestAgreementOf(t *testing.T) {

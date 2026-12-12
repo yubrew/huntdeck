@@ -3,7 +3,7 @@ package web
 import (
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // Bodies of the JSON API's responses that the handlers build here (the

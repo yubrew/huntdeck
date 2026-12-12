@@ -16,12 +16,12 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/huntmail/setup"
-	"github.com/mdpsec/huntdeck/internal/overrides"
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/platform/independent"
-	"github.com/mdpsec/huntdeck/internal/scheduler"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/huntmail/setup"
+	"github.com/yubrew/huntdeck/internal/overrides"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform/independent"
+	"github.com/yubrew/huntdeck/internal/scheduler"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // Pinger is the database health check the server depends on.

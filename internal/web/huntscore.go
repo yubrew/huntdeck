@@ -7,8 +7,8 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/mdpsec/huntdeck/internal/huntscore"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/huntscore"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // huntLabels name a HuntScore's parts.

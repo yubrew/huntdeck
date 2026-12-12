@@ -9,7 +9,7 @@ import (
 	"slices"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 // Scope history: GET /programs/{slug}/versions lists every accepted version

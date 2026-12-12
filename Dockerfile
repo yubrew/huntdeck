@@ -11,7 +11,7 @@ ARG VERSION=dev
 ARG TARGETOS=linux
 ARG TARGETARCH
 RUN CGO_ENABLED=0 GOOS=${TARGETOS} GOARCH=${TARGETARCH} go build -trimpath \
-      -ldflags "-s -w -X github.com/mdpsec/huntdeck/internal/version.Version=${VERSION}" \
+      -ldflags "-s -w -X github.com/yubrew/huntdeck/internal/version.Version=${VERSION}" \
       -o /out/huntdeck ./cmd/huntdeck \
  && mkdir -p /out/data
 

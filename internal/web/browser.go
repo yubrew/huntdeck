@@ -7,7 +7,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/mdpsec/huntdeck/internal/weblogin"
+	"github.com/yubrew/huntdeck/internal/weblogin"
 )
 
 // Settings' Browser tab: the one Chrome website logins share

@@ -13,9 +13,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/httpclient"
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/weblogin"
+	"github.com/yubrew/huntdeck/internal/httpclient"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/weblogin"
 )
 
 // The website (hackerone.com) has what the Hacker API doesn't: stats for

@@ -6,8 +6,8 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/humanize"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/humanize"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // RunProgress is how far a running poll has got (syncer.Progress): the

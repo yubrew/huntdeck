@@ -3,7 +3,7 @@ package store
 import (
 	"context"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 // SetRequirements records what a program requires of hackers.

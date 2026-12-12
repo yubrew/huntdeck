@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // A read-only copy published at HUNTDECK_PUBLIC_URL (Deps.PublicURL) may

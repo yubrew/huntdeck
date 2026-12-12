@@ -4,7 +4,7 @@ import (
 	"math"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // Where a platform publishes only running totals (Intigriti; Bugcrowd's

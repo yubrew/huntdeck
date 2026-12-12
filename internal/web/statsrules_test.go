@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // statsMonths is a year of months from f, for the Stats page's tests.

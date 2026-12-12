@@ -5,7 +5,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 func TestMailSlug(t *testing.T) {

@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/mdpsec/huntdeck/internal/huntmail"
+	"github.com/yubrew/huntdeck/internal/huntmail"
 )
 
 // The link a signup mail is about: verify the address, confirm the

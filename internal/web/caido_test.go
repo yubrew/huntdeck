@@ -8,9 +8,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/platform/independent"
-	"github.com/mdpsec/huntdeck/internal/scope"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform/independent"
+	"github.com/yubrew/huntdeck/internal/scope"
 )
 
 // A program's scope downloads as a Caido configuration file, and the

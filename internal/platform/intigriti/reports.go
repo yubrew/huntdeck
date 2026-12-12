@@ -32,7 +32,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 // ReportsConfigured implements platform.ReportFetcher: reports need the

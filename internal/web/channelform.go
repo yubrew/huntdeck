@@ -7,8 +7,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/mdpsec/huntdeck/internal/notify"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/notify"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // channelForm is the add/edit channel form.

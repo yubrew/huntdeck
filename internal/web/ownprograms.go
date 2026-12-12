@@ -11,9 +11,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/platform/independent"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform/independent"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // Programs that aren't on a supported platform, such as ones companies run

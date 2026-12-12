@@ -5,9 +5,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/platform/fake"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform/fake"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // Where the listing can't tell paused from open (Bugcrowd), the brief's

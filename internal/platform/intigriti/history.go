@@ -8,7 +8,7 @@ import (
 	"slices"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 // Scope history: every published scope ("domains") version can be read at

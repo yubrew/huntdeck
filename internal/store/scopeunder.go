@@ -4,7 +4,7 @@ import (
 	"context"
 	"strings"
 
-	"github.com/mdpsec/huntdeck/internal/scope"
+	"github.com/yubrew/huntdeck/internal/scope"
 )
 
 // Scope the scope check shows beside its verdict: what's listed under a

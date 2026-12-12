@@ -12,7 +12,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 func writeJSON(w http.ResponseWriter, status int, v any) {

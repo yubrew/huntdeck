@@ -13,9 +13,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/browser"
-	"github.com/mdpsec/huntdeck/internal/totp"
-	"github.com/mdpsec/huntdeck/internal/weblogin"
+	"github.com/yubrew/huntdeck/internal/browser"
+	"github.com/yubrew/huntdeck/internal/totp"
+	"github.com/yubrew/huntdeck/internal/weblogin"
 )
 
 // oktaSite is Bugcrowd's sign-in as Chrome meets it, on one server: the

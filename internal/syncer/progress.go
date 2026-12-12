@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 // Progress is how far a running poll has got, for Settings to show it's

@@ -3,8 +3,8 @@ package syncer
 import (
 	"math"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // countedDays is the window of the 90-day figures worked out from totals.

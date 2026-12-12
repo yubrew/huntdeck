@@ -3,7 +3,7 @@ package web
 import (
 	"strings"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // The watchlist: programs a visitor watches, kept in their browser

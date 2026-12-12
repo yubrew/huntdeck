@@ -7,7 +7,7 @@ import (
 	"net/url"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 // inviteJSON is one entry of GET /api/core/researcher/invites, the web

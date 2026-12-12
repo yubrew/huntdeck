@@ -6,7 +6,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // restartPoll is how often a waiting restart looks for running polls.

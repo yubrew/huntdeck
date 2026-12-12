@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/httpclient"
+	"github.com/yubrew/huntdeck/internal/httpclient"
 )
 
 // cloudflare calls Cloudflare's API with the user's token. The token is

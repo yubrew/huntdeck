@@ -4,8 +4,8 @@ import (
 	"context"
 	"errors"
 
-	"github.com/mdpsec/huntdeck/internal/platform/independent"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/platform/independent"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // SaveOwn stores the programs added by hand: the whole listing, with an

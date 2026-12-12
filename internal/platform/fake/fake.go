@@ -8,7 +8,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 // Platform serves whatever programs and scopes the test sets.

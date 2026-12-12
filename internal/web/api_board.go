@@ -3,7 +3,7 @@ package web
 import (
 	"net/http"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // /api/v1/board is the hunt board's summary: its headline numbers, the

@@ -10,8 +10,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/store"
-	"github.com/mdpsec/huntdeck/internal/syncer"
+	"github.com/yubrew/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/syncer"
 )
 
 // Settings are one platform's polling settings.

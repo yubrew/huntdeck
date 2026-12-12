@@ -13,7 +13,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/mdpsec/huntdeck/internal/db"
+	"github.com/yubrew/huntdeck/internal/db"
 )
 
 // ErrNotEmpty means a seed can't be loaded because the database already

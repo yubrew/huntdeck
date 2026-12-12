@@ -6,8 +6,8 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/reports"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/reports"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // A program page's "Your reports" panel: the user's own reports to the

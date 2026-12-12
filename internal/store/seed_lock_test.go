@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/db"
+	"github.com/yubrew/huntdeck/internal/db"
 )
 
 // Exporting doesn't hold the live database's write lock, so a running

@@ -4,8 +4,8 @@ import (
 	"math"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/reports"
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/reports"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // A duplicate's original in the reports API: what the platform showed

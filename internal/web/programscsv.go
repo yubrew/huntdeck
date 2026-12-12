@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // The Programs list as CSV (GET /programs.csv): the same filters and sort

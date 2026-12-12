@@ -1,4 +1,4 @@
-module github.com/mdpsec/huntdeck
+module github.com/yubrew/huntdeck
 
 go 1.27.5
 

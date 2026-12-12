@@ -21,8 +21,8 @@ import (
 
 	"golang.org/x/time/rate"
 
-	"github.com/mdpsec/huntdeck/internal/logging"
-	"github.com/mdpsec/huntdeck/internal/version"
+	"github.com/yubrew/huntdeck/internal/logging"
+	"github.com/yubrew/huntdeck/internal/version"
 )
 
 // Options configures a Client. Zero values get sensible defaults.
@@ -94,7 +94,7 @@ func New(o Options) *Client {
 		o.MaxBodyBytes = 32 << 20
 	}
 	if o.UserAgent == "" {
-		o.UserAgent = "HuntDeck/" + version.Version + " (+https://github.com/mdpsec/huntdeck)"
+		o.UserAgent = "HuntDeck/" + version.Version + " (+https://github.com/yubrew/huntdeck)"
 	}
 	if o.Sleep == nil {
 		o.Sleep = sleepCtx

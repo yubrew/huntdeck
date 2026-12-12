@@ -14,8 +14,8 @@ import (
 	"errors"
 	"strconv"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/weblogin"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/weblogin"
 )
 
 const originalQuery = `query($id: Int!) {

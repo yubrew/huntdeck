@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 // reportsCmd reads the user's own reports from each configured platform

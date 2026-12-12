@@ -3,7 +3,7 @@ package fake
 import (
 	"context"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 // Reporting is a fake platform that also lists the account's own reports.

@@ -10,7 +10,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/mdpsec/huntdeck/internal/httpclient"
+	"github.com/yubrew/huntdeck/internal/httpclient"
 )
 
 // thanksServer serves acme-bug-bounty's Thanks list, 12 hunters a page, and

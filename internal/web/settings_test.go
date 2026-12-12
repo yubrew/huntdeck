@@ -12,8 +12,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/notify"
-	"github.com/mdpsec/huntdeck/internal/scheduler"
+	"github.com/yubrew/huntdeck/internal/notify"
+	"github.com/yubrew/huntdeck/internal/scheduler"
 )
 
 func TestPollNowFromSettings(t *testing.T) {

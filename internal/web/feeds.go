@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/store"
+	"github.com/yubrew/huntdeck/internal/store"
 )
 
 // Atom feeds of changes, for feed readers: /changes.atom takes the Changes

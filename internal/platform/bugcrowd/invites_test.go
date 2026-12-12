@@ -6,7 +6,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 func TestInvitedProgramsListed(t *testing.T) {

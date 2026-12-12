@@ -24,9 +24,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/browser"
-	"github.com/mdpsec/huntdeck/internal/platform"
-	"github.com/mdpsec/huntdeck/internal/totp"
+	"github.com/yubrew/huntdeck/internal/browser"
+	"github.com/yubrew/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/totp"
 )
 
 // RetryAfter is how long a failed browser login blocks the next one.

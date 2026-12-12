@@ -9,7 +9,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 // RecordProgramStats stores a program's public stats. There is one snapshot

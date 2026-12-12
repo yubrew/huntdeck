@@ -12,8 +12,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mdpsec/huntdeck/internal/browser"
-	"github.com/mdpsec/huntdeck/internal/totp"
+	"github.com/yubrew/huntdeck/internal/browser"
+	"github.com/yubrew/huntdeck/internal/totp"
 )
 
 // loginSite is a sign-in in three pages: the email, then the password with

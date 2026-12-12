@@ -9,7 +9,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/mdpsec/huntdeck/internal/platform"
+	"github.com/yubrew/huntdeck/internal/platform"
 )
 
 // fakeCreds is an engagement's credentials: sets handed out, one left in

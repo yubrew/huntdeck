@@ -1,6 +1,6 @@
 services:
   huntdeck:
-    image: ghcr.io/mdpsec/huntdeck:latest
+    image: ghcr.io/yubrew/huntdeck:latest
     build: .
     restart: unless-stopped
     init: true # reaps the login browser's child processes
