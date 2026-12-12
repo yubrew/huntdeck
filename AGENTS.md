@@ -90,7 +90,7 @@ once no poll is running.
 
 | Symptom | Cause and fix |
 |---|---|
-| `docker compose pull` is denied, or says there's no matching manifest for `linux/arm64` | Build it instead: `docker compose up -d --build` (the published image is amd64 only) |
+| `docker compose pull` is denied, or says there's no matching manifest | Build it instead: `docker compose up -d --build` (the image is published for amd64 and arm64; on arm64 its login browser is Chromium rather than Google Chrome) |
 | The build can't reach the network (`docker0 ... does not exist`) | Hosts without the default bridge: build with host networking, e.g. a `docker-compose.override.yml` with `build: {context: ., network: host}` under `huntdeck` |
 | `421` and a page about `HUNTDECK_ALLOWED_HOSTS` | Opened by a hostname HuntDeck doesn't know: add it to `HUNTDECK_ALLOWED_HOSTS` in `.env`, then `docker compose up -d` |
 | "starter seed not downloaded; starting empty" | No internet to GitHub, or the download failed. Harmless: it fills up from its own polls. `HUNTDECK_SEED_URL=off` silences it |

@@ -37,16 +37,20 @@ type Analytics struct {
 	Main                      string  // the currency most was earned in
 	PerWeek, PerMonth         float64 // reports, over the range's length
 	EarnedPerMonth            float64 // in Main
-	ThisMonth                 int
-	ThisMonthEarned           []Amount
-	Months                    []Month
-	Severities                []SeverityRow
-	Agreement                 Agreement
-	Originals                 Originals // duplicates against their originals
-	Platforms                 []PlatformRow
-	Programs                  []ProgramRow
-	Times                     Times
-	Span                      time.Duration // how long the range covers, for the rates
+	// EarnedPerReport is what the range's reports earned (whenever paid),
+	// in Main, per report submitted; EarnedPerNonDuplicate per one that
+	// isn't a duplicate. NaN without such reports.
+	EarnedPerReport, EarnedPerNonDuplicate float64
+	ThisMonth                              int
+	ThisMonthEarned                        []Amount
+	Months                                 []Month
+	Severities                             []SeverityRow
+	Agreement                              Agreement
+	Originals                              Originals // duplicates against their originals
+	Platforms                              []PlatformRow
+	Programs                               []ProgramRow
+	Times                                  Times
+	Span                                   time.Duration // how long the range covers, for the rates
 }
 
 // Month is one month's reports by outcome and money awarded in it.
@@ -422,6 +426,13 @@ func Analyse(all []store.MyReport, rg Range, zone *time.Location, published map[
 		}
 		a.EarnedPerMonth = mainTotal / (weeks * 12 / 52)
 	}
+	cohort := 0.0
+	for _, e := range Earned(inRange, nil) {
+		if e.Currency == a.Main {
+			cohort = e.Value
+		}
+	}
+	a.EarnedPerReport, a.EarnedPerNonDuplicate = per(cohort, a.Reports), per(cohort, a.Reports-a.Duplicates)
 	for _, s := range Severities {
 		a.Severities = append(a.Severities, *sevs[s.Key])
 	}
@@ -461,4 +472,12 @@ func merge(a, b []Amount) []Amount {
 		by[x.Currency] += x.Value
 	}
 	return amounts(by)
+}
+
+// per is total shared over n, or NaN for none.
+func per(total float64, n int) float64 {
+	if n <= 0 {
+		return math.NaN()
+	}
+	return total / float64(n)
 }

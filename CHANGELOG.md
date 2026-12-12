@@ -5,7 +5,7 @@ the API under `/api/v1` and `/api/v2`, the configuration variables and the
 database (upgraded in place on start) stay compatible within a major
 version.
 
-## Unreleased
+## v1.7.1 (2026-12-12)
 
 - **Immunefi**: web3 bug bounties and audit competitions, read from the
   public list of programs Immunefi's website publishes, without an account
@@ -14,8 +14,17 @@ version.
   apps) with the date each was added, the bounty table, and the impacts in
   scope, out-of-scope rules, known issues and audits as the program's
   policy. One request a poll.
-- Built with Go 1.27.5 and `golang.org/x/net` 0.64.0, for their security
-  fixes.
+- The container image is built by GitHub Actions for amd64 and arm64
+  (`.github/workflows/image.yml`), so `docker compose pull` also works on
+  Apple Silicon and other arm64 hosts.
+
+## v1.7.0 (2026-12-11)
+
+- Analytics: a **Per report** tile, what the range's reports earned per
+  report submitted, with the same per report that isn't a duplicate below
+  (the analytics API's `earned_per_report` and `earned_per_non_duplicate`).
+- Security: built with Go 1.27.5 and `golang.org/x/net` v0.64.0, which fix
+  advisories in `net/http`, HTTP/2, `mime/multipart` and `encoding/json`.
 
 ## v1.6.0 (2026-12-10)
 
