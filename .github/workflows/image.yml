@@ -3,7 +3,7 @@
 # publishes that version and latest; main publishes latest; any other
 # branch built here publishes its own name (y/web3 as y-web3). Run it by
 # hand (Actions > Image > Run workflow) with "latest" ticked to publish a
-# branch as latest too.
+# branch as latest too. Nothing is published unless `make check` passes.
 name: Image
 
 on:
@@ -26,7 +26,11 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  check:
+    uses: ./.github/workflows/check.yml
+
   image:
+    needs: check
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:

@@ -19,7 +19,8 @@ lint:
 vuln:
 	govulncheck ./...
 
-# Every check a change must pass, run locally (there's no hosted CI).
+# Every check a change must pass. GitHub Actions runs it on pull requests
+# and before an image is published (.github/workflows/check.yml).
 check: lint test vuln
 
 docker:

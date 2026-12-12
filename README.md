@@ -80,9 +80,9 @@ docker compose pull     # the published image, ghcr.io/yubrew/huntdeck
 docker compose up -d    # or `docker compose up -d --build` to build it yourself
 ```
 
-Open <http://127.0.0.1:8080>. The published image is for x86-64 (amd64);
-on an ARM machine (Apple Silicon, Raspberry Pi, ARM servers) use
-`docker compose up -d --build`.
+Open <http://127.0.0.1:8080>. The published image is for x86-64 (amd64)
+and ARM (arm64: Apple Silicon, Raspberry Pi, ARM servers); on ARM its
+browser for website logins is Chromium rather than Google Chrome.
 
 1. **It starts with data.** On its first start HuntDeck downloads the public
    starter seed once (about 35 MB): months of history for the public
