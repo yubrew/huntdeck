@@ -28,15 +28,16 @@ docker:
 
 # The release image, with an SBOM and provenance attached, pushed to IMAGE
 # as VERSION and latest. Run from a clean checkout of the tag being
-# released; needs `docker login ghcr.io`. linux/amd64 by default: arm64
-# (PLATFORMS=linux/amd64,linux/arm64) uses Chromium instead of Google
-# Chrome for the login browser, and building it on an amd64 host needs
-# arm64 emulation once per host:
-#   docker run --privileged --rm tonistiigi/binfmt --install arm64
+# released; needs `docker login ghcr.io`. GitHub Actions publishes the same
+# image for every version tag (.github/workflows/image.yml), so this is
+# for releasing without it. Both platforms, as the workflow builds: arm64
+# uses Chromium instead of Google Chrome for the login browser, and
+# building the platform the host isn't needs emulation once per host:
+#   docker run --privileged --rm tonistiigi/binfmt --install arm64,amd64
 # e.g. BUILDER_FLAGS="--driver-opt network=host" on hosts without a docker0 bridge
 BUILDER_FLAGS ?=
 IMAGE ?= ghcr.io/yubrew/huntdeck
-PLATFORMS ?= linux/amd64
+PLATFORMS ?= linux/amd64,linux/arm64
 release-image:
 	@case "$(VERSION)" in v[0-9]*) ;; *) echo "VERSION=vX.Y.Z, the tag being released" >&2; exit 1;; esac
 	@test -z "$$(git status --porcelain)" || { echo "commit or stash first: the image is built from the checkout" >&2; exit 1; }

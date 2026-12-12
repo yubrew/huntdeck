@@ -318,7 +318,7 @@ func TestSeedURL(t *testing.T) {
 			t.Errorf("HUNTDECK_SEED_URL=%q: %q, %v; want %q", tt.set, cfg.SeedURL, err, tt.want)
 		}
 	}
-	if !strings.HasPrefix(DefaultSeedURL, "https://github.com/yubrew/huntdeck/releases/download/seed/") {
+	if !strings.HasPrefix(DefaultSeedURL, "https://github.com/mdpsec/huntdeck/releases/download/seed/") {
 		t.Errorf("DefaultSeedURL = %s", DefaultSeedURL)
 	}
 }
