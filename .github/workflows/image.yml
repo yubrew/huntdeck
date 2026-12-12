@@ -1,0 +1,64 @@
+# Builds the container image on GitHub's runners and pushes it to
+# ghcr.io/<owner>/huntdeck, for amd64 and arm64. A version tag (v1.2.3)
+# publishes that version and latest; main publishes latest; any other
+# branch built here publishes its own name (y/web3 as y-web3). Run it by
+# hand (Actions > Image > Run workflow) with "latest" ticked to publish a
+# branch as latest too.
+name: Image
+
+on:
+  push:
+    branches: [main, "y/**"]
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      latest:
+        description: Also tag this build as latest
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  packages: write
+
+concurrency:
+  group: image-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  image:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      # arm64's final stage installs packages under emulation; the Go build
+      # itself cross-compiles on the runner.
+      - uses: docker/setup-qemu-action@v3
+        with:
+          platforms: arm64
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - id: meta
+        uses: docker/metadata-action@v5
+        with:
+          images: ghcr.io/${{ github.repository_owner }}/huntdeck
+          tags: |
+            type=ref,event=tag
+            type=ref,event=branch,enable=${{ github.ref != 'refs/heads/main' }}
+            type=raw,value=latest,enable=${{ github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v') || inputs.latest == true }}
+          labels: |
+            org.opencontainers.image.licenses=FSL-1.1-ALv2
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          platforms: linux/amd64,linux/arm64
+          build-args: VERSION=${{ steps.meta.outputs.version }}
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+          push: true
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
