@@ -99,6 +99,7 @@ type Config struct {
 	Bugcrowd  Bugcrowd
 	Intigriti Intigriti
 	YesWeHack YesWeHack
+	Immunefi  Immunefi
 	// HuntMail is the user's HuntMail inbox, read by the Email page.
 	HuntMail HuntMail
 	// HUNTDECK_SOURCES: platforms HuntDeck has no client for, read from
@@ -178,6 +179,18 @@ type YesWeHack struct {
 
 // Enabled reports whether YesWeHack should be polled.
 func (y YesWeHack) Enabled() bool { return y.Email != "" || y.Token != "" || y.PublicOnly }
+
+// Immunefi holds Immunefi's polling settings. It needs no account: every
+// poll reads the one public document of its programs. Its terms ask for
+// Immunefi's consent to automated access, so it's off until Enabled.
+type Immunefi struct {
+	On            bool          // IMF_ENABLED
+	FullInterval  time.Duration // IMF_FULL_INTERVAL
+	QuickInterval time.Duration // IMF_QUICK_INTERVAL
+}
+
+// Enabled reports whether Immunefi should be polled.
+func (i Immunefi) Enabled() bool { return i.On }
 
 // HuntMail is the user's HuntMail inbox: a catch-all for hunting on their
 // own Cloudflare account (https://github.com/mdpsec/huntmail). Its address
@@ -394,6 +407,12 @@ func Load(src Source) (Config, error) {
 		r.errs = append(r.errs, errors.New("YWH_TOTP_SECRET needs YWH_EMAIL and YWH_PASSWORD"))
 	}
 
+	cfg.Immunefi = Immunefi{
+		On:            r.bool("IMF_ENABLED", false),
+		FullInterval:  r.duration("IMF_FULL_INTERVAL", 6*time.Hour),
+		QuickInterval: r.duration("IMF_QUICK_INTERVAL", time.Hour),
+	}
+
 	cfg.HuntMail = HuntMail{URL: Secret(strings.TrimSpace(r.get("HUNTMAIL_URL", ""))), Key: Secret(strings.TrimSpace(r.get("HUNTMAIL_API_KEY", "")))}
 	if h := cfg.HuntMail; (h.URL == "") != (h.Key == "") {
 		r.errs = append(r.errs, errors.New("HUNTMAIL_URL and HUNTMAIL_API_KEY must be set together"))
@@ -532,6 +551,7 @@ func readOnlyConflicts(cfg Config) []error {
 		{cfg.Bugcrowd.Enabled(), "Bugcrowd credentials (BC_*)"},
 		{cfg.Intigriti.Enabled() || cfg.Intigriti.Email != "", "Intigriti credentials (IT_*)"},
 		{cfg.YesWeHack.Enabled(), "YesWeHack credentials (YWH_*)"},
+		{cfg.Immunefi.Enabled(), "IMF_ENABLED"},
 		{cfg.VNC, "HUNTDECK_VNC"},
 		{cfg.Proxy != nil, "HUNTDECK_PROXY"},
 		{len(cfg.Sources.List) > 0, "HUNTDECK_SOURCES"},

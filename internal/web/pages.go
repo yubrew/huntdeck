@@ -121,6 +121,8 @@ func canonicalPlatform(name string) string {
 		return "intigriti"
 	case "ywh":
 		return "yeswehack"
+	case "imf":
+		return "immunefi"
 	}
 	return n
 }

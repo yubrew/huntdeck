@@ -153,6 +153,7 @@ scope tracker, on this machine with Docker Compose, then check it works.
 | Bugcrowd | Email, password and authenticator secret (`BC_EMAIL`, `BC_PASSWORD`, `BC_TOTP_SECRET`), or `BC_PUBLIC_ONLY=true` | The JSON the website uses, signed in from a built-in browser |
 | Intigriti | Personal access token (`IT_TOKEN`); optional website login for what the API lacks | Official researcher API |
 | YesWeHack | Email, password and authenticator secret (`YWH_EMAIL`, `YWH_PASSWORD`, `YWH_TOTP_SECRET`), or `YWH_PUBLIC_ONLY=true` | The API the website uses |
+| Immunefi | No account: `IMF_ENABLED=true`, once you have Immunefi's consent to automated access (its terms ask for it) | The public list of programs its website publishes, one request a poll |
 | Anything else | A script of yours that writes a JSON document | [Custom sources](docs/custom-sources.md) |
 
 Your own reports (Reports, Analytics) come with the HackerOne token, the

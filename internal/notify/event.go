@@ -338,6 +338,8 @@ func platformLabel(name string) string {
 		return "Intigriti"
 	case "yeswehack":
 		return "YesWeHack"
+	case "immunefi":
+		return "Immunefi"
 	}
 	return name
 }

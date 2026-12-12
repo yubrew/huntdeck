@@ -41,6 +41,7 @@
   --pf-bugcrowd:  light-dark(#d9580a, #ff8f3d);
   --pf-intigriti: light-dark(#0f8f81, #2dd4bf);
   --pf-yeswehack: light-dark(#c8183e, #ff5277);
+  --pf-immunefi:  light-dark(#7a3fd1, #b794f6);
   --pf-independent: light-dark(#5f6b7a, #a3b1c2);
 }
 /* Nord: cool slate grey with frost blue, softer and lower glare (after the Nord palette). */
@@ -68,6 +69,7 @@
   --pf-bugcrowd:  light-dark(#b8541c, #d9935a);
   --pf-intigriti: light-dark(#2e7d6b, #7fc4a8);
   --pf-yeswehack: light-dark(#b32e5c, #f07090);
+  --pf-immunefi:  light-dark(#7650b8, #b59cdf);
   --pf-independent: light-dark(#5c6677, #a7b3c4);
 }
 /* Graphite: neutral greys with no tint and a black or white accent; colour only where it means something. */
@@ -95,6 +97,7 @@
   --pf-bugcrowd:  light-dark(#d9580a, #ff8f3d);
   --pf-intigriti: light-dark(#0f8f81, #2dd4bf);
   --pf-yeswehack: light-dark(#c8183e, #ff5277);
+  --pf-immunefi:  light-dark(#7a3fd1, #b794f6);
   --pf-independent: light-dark(#5f6b7a, #a3b1c2);
 }
 /* Tints, worked out again wherever a palette is set so they follow it. */

@@ -231,6 +231,30 @@ func TestIntigritiAndYesWeHackConfig(t *testing.T) {
 	}
 }
 
+// Immunefi needs no credentials, so it's on only when asked for.
+func TestImmunefiConfig(t *testing.T) {
+	cfg, err := Load(source(nil, nil))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if im := cfg.Immunefi; im.Enabled() || im.FullInterval != 6*time.Hour || im.QuickInterval != time.Hour {
+		t.Errorf("defaults: %+v", im)
+	}
+	cfg, err = Load(source(map[string]string{"IMF_ENABLED": "true", "IMF_QUICK_INTERVAL": "2h"}, nil))
+	if err != nil || !cfg.Immunefi.Enabled() || cfg.Immunefi.QuickInterval != 2*time.Hour {
+		t.Errorf("enabled: %+v, %v", cfg.Immunefi, err)
+	}
+	if _, err := Load(source(map[string]string{"IMF_ENABLED": "sure"}, nil)); err == nil || !strings.Contains(err.Error(), "IMF_ENABLED") {
+		t.Errorf("a bad IMF_ENABLED: %v", err)
+	}
+	if _, err := Load(source(map[string]string{"HUNTDECK_READ_ONLY": "1", "IMF_ENABLED": "1"}, nil)); err == nil || !strings.Contains(err.Error(), "IMF_ENABLED") {
+		t.Errorf("a read-only copy polling Immunefi: %v", err)
+	}
+	if _, errs := parseSources("immunefi=/data/a.json imf=/data/b.json"); len(errs) != 2 {
+		t.Errorf("custom sources named after Immunefi: %v", errs)
+	}
+}
+
 func TestSecretNeverPrints(t *testing.T) {
 	s := Secret("tok-xyz")
 	var buf bytes.Buffer

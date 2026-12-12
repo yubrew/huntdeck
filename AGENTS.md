@@ -8,7 +8,8 @@ and running it for a user, and changing its code. Start with
 
 A self-hosted, **single-container** Go application for bug bounty hunters. It
 pulls programs and scope, **including private invites**, from HackerOne,
-Bugcrowd, Intigriti and YesWeHack with the user's own credentials, stores
+Bugcrowd, Intigriti and YesWeHack with the user's own credentials (and
+Immunefi's public web3 programs, without an account), stores
 everything in embedded SQLite, tracks changes over time, collects public
 program stats, reads the user's own reports (titles, states, dates and
 bounties only: never write-ups or comment text) for Reports and Analytics,

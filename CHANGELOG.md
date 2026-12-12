@@ -5,6 +5,18 @@ the API under `/api/v1` and `/api/v2`, the configuration variables and the
 database (upgraded in place on start) stay compatible within a major
 version.
 
+## Unreleased
+
+- **Immunefi**: web3 bug bounties and audit competitions, read from the
+  public list of programs Immunefi's website publishes, without an account
+  (`IMF_ENABLED=true`; off by default, as Immunefi's terms of use ask for
+  its consent to automated access). Assets (contracts, repositories, web
+  apps) with the date each was added, the bounty table, and the impacts in
+  scope, out-of-scope rules, known issues and audits as the program's
+  policy. One request a poll.
+- Built with Go 1.27.5 and `golang.org/x/net` 0.64.0, for their security
+  fixes.
+
 ## v1.6.0 (2026-12-10)
 
 - Reports: **Update all** checks the platforms of the reports in view for

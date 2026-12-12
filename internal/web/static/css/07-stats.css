@@ -47,6 +47,7 @@ col.w-weak { width: 22%; }
 .pf-bugcrowd  { --pf: var(--pf-bugcrowd); }
 .pf-intigriti { --pf: var(--pf-intigriti); }
 .pf-yeswehack { --pf: var(--pf-yeswehack); }
+.pf-immunefi  { --pf: var(--pf-immunefi); }
 .pf-independent { --pf: var(--pf-independent); } /* programs added by hand: slate, apart from the platforms */
 
 .sev { font: 600 11px var(--mono); text-transform: uppercase; letter-spacing: .03em; }

@@ -156,3 +156,14 @@ func TestNotesOnOneLine(t *testing.T) {
 		t.Errorf("no notes = %+v", n)
 	}
 }
+
+// Immunefi's requirements read as what they are there: an identity check
+// when a bounty is paid, and programs by invitation.
+func TestRequiresImmunefi(t *testing.T) {
+	t.Parallel()
+	got := requires("immunefi", store.ProgramRequirements{Known: true, Requirements: platform.Requirements{IDVerified: true, Application: true}})
+	if len(got) != 2 || got[0].Label != "KYC" || !strings.Contains(got[0].Title, "before a payout") ||
+		got[1].Label != "Invite" || !strings.Contains(got[1].Title, "invited researchers") {
+		t.Errorf("chips = %+v", got)
+	}
+}

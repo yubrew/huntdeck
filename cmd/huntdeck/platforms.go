@@ -19,6 +19,7 @@ import (
 	"github.com/mdpsec/huntdeck/internal/platform/bugcrowd"
 	"github.com/mdpsec/huntdeck/internal/platform/custom"
 	"github.com/mdpsec/huntdeck/internal/platform/hackerone"
+	"github.com/mdpsec/huntdeck/internal/platform/immunefi"
 	"github.com/mdpsec/huntdeck/internal/platform/intigriti"
 	"github.com/mdpsec/huntdeck/internal/platform/yeswehack"
 	"github.com/mdpsec/huntdeck/internal/scheduler"
@@ -175,6 +176,17 @@ func buildPlatforms(cfg config.Config, host *weblogin.Host) ([]configured, error
 		}
 		out = append(out, configured{Platform: c, fullInterval: y.FullInterval, quickInterval: y.QuickInterval, concurrency: y.Concurrency})
 	}
+	if im := cfg.Immunefi; im.Enabled() {
+		// One request a poll, for the whole document: no rate to tune, and
+		// scope costs no requests, so one worker writes it.
+		c, err := immunefi.New(immunefi.Options{
+			HTTP: httpclient.New(httpclient.Options{RatePerSecond: 0.2, Burst: 1, Proxy: cfg.Proxy, MaxBodyBytes: immunefi.MaxBytes}),
+		})
+		if err != nil {
+			return nil, err
+		}
+		out = append(out, configured{Platform: c, fullInterval: im.FullInterval, quickInterval: im.QuickInterval, concurrency: 1})
+	}
 	// Custom sources: platforms HuntDeck has no client for, read from a
 	// document a script of the user's writes. New programs are picked up
 	// every quarter of the full interval.
@@ -241,7 +253,7 @@ func openSchedule(ctx context.Context, st *store.Store, ps []configured) (*sched
 
 // platformAliases maps short names users may type to platform names.
 var platformAliases = map[string]string{
-	"h1": hackerone.Name, "bc": bugcrowd.Name, "it": intigriti.Name, "ywh": yeswehack.Name,
+	"h1": hackerone.Name, "bc": bugcrowd.Name, "it": intigriti.Name, "ywh": yeswehack.Name, "imf": immunefi.Name,
 }
 
 func canonicalPlatform(name string) string {
@@ -278,7 +290,7 @@ func heldPlatforms(ctx context.Context, s *store.Store) ([]web.PlatformInfo, err
 		return nil, err
 	}
 	rank := func(name string) int {
-		if i := slices.Index([]string{hackerone.Name, bugcrowd.Name, intigriti.Name, yeswehack.Name}, name); i >= 0 {
+		if i := slices.Index([]string{hackerone.Name, bugcrowd.Name, intigriti.Name, yeswehack.Name, immunefi.Name}, name); i >= 0 {
 			return i
 		}
 		return 99

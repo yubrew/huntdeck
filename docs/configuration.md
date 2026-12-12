@@ -65,6 +65,8 @@ stay browsable.
 | `YWH_PUBLIC_ONLY` | `false` | Poll YesWeHack's public programs without an account |
 | `YWH_FULL_INTERVAL`, `YWH_QUICK_INTERVAL` | `6h`, `30m` | YesWeHack polling (`0` disables) |
 | `YWH_RATE`, `YWH_CONCURRENCY` | `2`, `2` | YesWeHack request rate and parallel fetches |
+| `IMF_ENABLED` | `false` | Read Immunefi's programs (web3 bug bounties and audit competitions). No account: each poll is one request for its public list, `immunefi.com/public-api/bounties.json`. Immunefi's terms of use ask for its consent to automated access, so turn it on once you have that |
+| `IMF_FULL_INTERVAL`, `IMF_QUICK_INTERVAL` | `6h`, `1h` | Immunefi polling (`0` disables). A full and a quick poll cost the same single request |
 | `HUNTMAIL_URL`, `HUNTMAIL_API_KEY` | — | Your [HuntMail](https://github.com/mdpsec/huntmail) inbox, for the Email page and each program's Email tab: the address with its base path and the API key, as HuntMail's setup printed them (`https://<worker>.<subdomain>.workers.dev/<base path>`), or as HuntDeck saved them when it set HuntMail up (Email › HuntMail › Setup). Both or neither; the address is kept secret like the key, since its path is one. HuntDeck reads it from the server only, straight to Cloudflare (not through `HUNTDECK_PROXY`), when you open a page that shows mail |
 | `HUNTMAIL_DOMAINS` | HuntMail's | Domains to make new addresses on, comma-separated (`example.com, example.net`); empty: the ones HuntMail was set up for, the busiest first |
 

@@ -33,6 +33,8 @@ func platformLabel(name string) string {
 		return "Intigriti"
 	case "yeswehack":
 		return "YesWeHack"
+	case "immunefi":
+		return "Immunefi"
 	case "hackenproof":
 		return "HackenProof"
 	case store.Independent:
@@ -57,6 +59,8 @@ func platformShort(name string) string {
 		return "IGT"
 	case "yeswehack":
 		return "YWH"
+	case "immunefi":
+		return "IMF"
 	case "hackenproof":
 		return "HP"
 	case store.Independent:

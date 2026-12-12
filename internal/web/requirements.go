@@ -24,7 +24,10 @@ func requires(platformName string, r store.ProgramRequirements) []reqChip {
 				*r.MinSignal, platformLabel(platformName)),
 		})
 	}
-	if r.IDVerified {
+	if r.IDVerified && platformName == "immunefi" {
+		// Immunefi checks identity when a bounty is paid, not before a report.
+		out = append(out, reqChip{Label: "KYC", Title: "An identity check (KYC) before a payout on Immunefi"})
+	} else if r.IDVerified {
 		out = append(out, reqChip{Label: "ID check", Title: "Identity-verified hackers only (ID verification on " + platformLabel(platformName) + ")"})
 	}
 	if r.Cleared {
@@ -33,7 +36,9 @@ func requires(platformName string, r store.ProgramRequirements) []reqChip {
 	if r.EEA {
 		out = append(out, reqChip{Label: "EEA", Title: "Residents of the European Economic Area only"})
 	}
-	if r.Application {
+	if r.Application && platformName == "immunefi" {
+		out = append(out, reqChip{Label: "Invite", Title: "Invite only: Immunefi takes reports from invited researchers"})
+	} else if r.Application {
 		out = append(out, reqChip{Label: "Apply", Title: "Researchers apply and must be accepted before testing"})
 	}
 	if r.Terms {

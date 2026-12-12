@@ -37,6 +37,7 @@ const (
 	GroupBugcrowd  = "bugcrowd"
 	GroupIntigriti = "intigriti"
 	GroupYesWeHack = "yeswehack"
+	GroupImmunefi  = "immunefi"
 	GroupHuntMail  = "huntmail"
 	GroupNetwork   = "network"
 )
@@ -92,6 +93,9 @@ var Editable = []Field{
 	{Name: "YWH_PUBLIC_ONLY", Group: GroupYesWeHack, Label: "Public programs without an account", Kind: KindBool},
 	{Name: "YWH_RATE", Group: GroupYesWeHack, Label: "Requests per second", Kind: KindNumber, Default: "2", Help: "0.1 to 5."},
 	{Name: "YWH_CONCURRENCY", Group: GroupYesWeHack, Label: "Parallel scope fetches", Kind: KindNumber, Default: "2", Help: "1 to 4."},
+
+	{Name: "IMF_ENABLED", Group: GroupImmunefi, Label: "Read Immunefi's programs", Kind: KindBool,
+		Help: "No account needed: one request a poll for the public list of programs. Immunefi's terms of use ask for its consent to automated access; turn this on once you have it."},
 
 	{Name: "HUNTMAIL_URL", Group: GroupHuntMail, Label: "Address", Kind: KindSecret,
 		Help: "Your HuntMail's address with its base path, as its setup printed it: https://<worker>.<subdomain>.workers.dev/<base path>. Kept secret like the key."},

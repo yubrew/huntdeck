@@ -76,6 +76,23 @@ What HuntDeck reads from each platform, and how.
 - **YesWeHack** uses the API its website uses (`api.yeswehack.com`), logging in
   with your email, password and authenticator code like the website does.
   Unofficial in the same way as Bugcrowd.
+- **Immunefi** (web3 bug bounties and audit competitions) is read from the
+  one public document its website publishes,
+  `immunefi.com/public-api/bounties.json`, without an account: every program
+  with its assets (contract addresses on block explorers, source on GitHub,
+  web apps), the impacts in scope by severity, the bounty table, what's out
+  of scope and prohibited, known issues, past audits, where a proof of
+  concept is required, KYC and the payout token. One request a poll, about
+  one an hour, and none per program; a document the server says is
+  unchanged isn't downloaded again. Each asset keeps Immunefi's own ID and
+  the date it was added. The in-scope and out-of-scope texts are stored as
+  the program's policy, in sections, so an edit to any of them is a policy
+  change. A competition that has ended is listed as closed, and a program
+  that hides its assets keeps whatever scope was stored. Immunefi's terms of
+  use prohibit automated access without its consent, so it's off until you
+  set `IMF_ENABLED=true`: ask Immunefi first. The document is undocumented:
+  if Immunefi changes it, its polls fail and nothing is removed. Your own
+  Immunefi reports aren't read: add them by hand.
 - **Your own reports** are read in polls, at most once an hour (Settings ›
   Polling switches them off per platform). HackerOne: the Hacker API's list
   of your reports (100 a page), a report's activities when it changed, and

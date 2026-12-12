@@ -67,10 +67,10 @@ type restartState struct {
 
 // accountGroups are the groups' keys in order, platforms first.
 var accountGroups = []string{config.GroupHackerOne, config.GroupBugcrowd, config.GroupIntigriti, config.GroupYesWeHack,
-	config.GroupHuntMail, config.GroupNetwork}
+	config.GroupImmunefi, config.GroupHuntMail, config.GroupNetwork}
 
 // accountPlatforms are the groups that are platforms, polled once saved.
-var accountPlatforms = []string{config.GroupHackerOne, config.GroupBugcrowd, config.GroupIntigriti, config.GroupYesWeHack}
+var accountPlatforms = []string{config.GroupHackerOne, config.GroupBugcrowd, config.GroupIntigriti, config.GroupYesWeHack, config.GroupImmunefi}
 
 // settingsTabOf is the tab a group's box is on: HuntMail's on its own
 // page's Setup tab ("email"), the rest on Settings › Accounts.
