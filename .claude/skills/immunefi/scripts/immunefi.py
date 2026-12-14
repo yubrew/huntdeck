@@ -6,7 +6,8 @@ usage: immunefi.py SLUG [--raw]
 Reads the local store that capture.py fills, and makes no request. Prints
 the program in the website's order: facts, overview, the full reward
 table and reward text, assets with contract address and chain, impacts,
-what's out of scope and prohibited, known issues and audits. Every text
+what's out of scope and prohibited, known issues and audits, and for a
+competition its dates, pools, texts and leaderboard. Every text
 is whole, as Immunefi has it. --raw prints the program's entry exactly as
 the document has it.
 """
@@ -60,13 +61,24 @@ def text(p, name):
 
 def program(p, snap, man):
     kind = "audit-competition" if {"Boost", "Attackathon"} & set(p["features"]) else "bug-bounty"
+    # A competition, or an older time-limited program: it has an end, a
+    # pool or a leaderboard. The leaderboard's rows are as Immunefi has them.
+    timed = kind != "bug-bounty" or p.get("endDate") or p.get("rewardsPool") or p.get("boostedLeaderboard")
+    competition = {
+        "ends": p.get("endDate"), "evaluation_ends": p.get("evaluationEndDate"),
+        "pool": p.get("rewardsPool") or None, "primary_pool": p.get("primaryPool") or None,
+        "all_stars_pool": p.get("allStarsPool") or None, "podium_pool": p.get("podiumPool") or None,
+        "intro": {"starting_in": text(p, "boostedIntroStartingIn"), "live": text(p, "boostedIntroLive"),
+                  "evaluating": text(p, "boostedIntroEvaluating"), "finished": text(p, "boostedIntroFinished")},
+        "summary_report": text(p, "boostedSummaryReport"), "leaderboard": p.get("boostedLeaderboard") or [],
+    } if timed else None
     return {
-        "name": p["project"], "slug": p["slug"], "url": f"https://immunefi.com/{kind}/{p['slug']}/",
+        "name": p["project"], "slug": p["slug"], "kind": kind, "url": f"https://immunefi.com/{kind}/{p['slug']}/",
         "fetched": store.last_run(), "unchanged_since": man["fetched_at"],
         "max_bounty": p.get("maxBounty"), "pool": p.get("rewardsPool") or None, "paid_in": p.get("rewardsToken"),
         "kyc": p.get("kyc"), "invite_only": p.get("inviteOnly"), "paused": p.get("isPaused"),
         "launched": (p.get("launchDate") or "")[:10], "updated": (p.get("updatedDate") or "")[:10],
-        "ends": (p.get("endDate") or "")[:10] or None,
+        "ends": (p.get("endDate") or "")[:10] or None, "competition": competition,
         "tags": {"ecosystem": p.get("ecosystem"), "project": p.get("projectType"), "product": p.get("productType"),
                  "language": p.get("language")},
         "website": p.get("websiteUrl"), "codebase": p.get("githubUrl"),

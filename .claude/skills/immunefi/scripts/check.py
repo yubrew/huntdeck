@@ -8,8 +8,8 @@ usage: check.py
               the entry stored whole, and equals the raw document's entry
               but for the volatile parts
 3. coverage   each field of each program is in a section or a known fact
-4. convert    immunefi.py's output has every row of every list, and
-              every text whole
+4. convert    immunefi.py's output has every row of every list, every
+              text whole, and a competition's texts and leaderboard
 
 Exits 1 when a step fails.
 """
@@ -41,6 +41,14 @@ def convert(raw, snap, man):
     bad = [k for k, name in TEXTS.items() if out[k] != said(name)]
     bad += [".".join(k) for k, name in NESTED.items() if out[k[0]][k[1]] != said(name)]
     bad += [k for k, name in LISTS.items() if len(out[k]) != len(raw.get(name) or [])]
+    comp, intro = out["competition"], {"starting_in": "boostedIntroStartingIn", "live": "boostedIntroLive",
+                                       "evaluating": "boostedIntroEvaluating", "finished": "boostedIntroFinished"}
+    if comp is None:
+        bad += [name for name in (*intro.values(), "boostedSummaryReport", "boostedLeaderboard", "endDate") if said(name) or raw.get(name)]
+    else:
+        bad += [f"competition.intro.{k}" for k, name in intro.items() if comp["intro"][k] != said(name)]
+        if comp["summary_report"] != said("boostedSummaryReport") or comp["leaderboard"] != (raw.get("boostedLeaderboard") or []):
+            bad.append("competition")
     if len(out["assets"]) != sum(1 for a in raw.get("assets") or [] if a.get("url", "").strip()):
         bad.append("assets")
     return bad

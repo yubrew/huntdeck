@@ -79,6 +79,11 @@ asked for; when they want the whole program, give:
    `prohibited.program`), then Immunefi's standard lists, which most
    programs share.
 
+6. For a competition (`kind: audit-competition`, or any program with a
+   `competition` block): when it ends and when evaluation ends, the pools,
+   the intro text for its current phase, the summary report link and the
+   leaderboard. A bug bounty has `competition: null`.
+
 The texts (`overview`, `rewards_text`, `assets_text`, `impacts_text`,
 the out-of-scope texts) are whole and in Immunefi's Markdown. Quote
 them; don't paraphrase a rule the user will rely on. `null` means the
@@ -100,4 +105,7 @@ source of truth.
 - `chain` comes from the block explorer's host; an explorer the script
   doesn't know is reported by its host name. Only EVM addresses are
   extracted.
+- A few older time-limited programs carry a `competition` block without
+  being marked as competitions; their `url` may not be the page
+  Immunefi serves them on.
 - `assets_hidden: true` means the program doesn't publish its assets.
